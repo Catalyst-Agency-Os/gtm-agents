@@ -12,6 +12,7 @@ AI agents for the work sales, marketing, RevOps and GTM teams repeat every week.
 
 | Agent | What it does | Built live |
 |---|---|---|
+| [AI search plan 2027](marketing/ai-search-plan-2027/) | Build the one-page pitch that gets an AI search line into your 2027 budget. | 2026-12-03 |
 | [Content agents](marketing/content-agents/) | A research agent finds what your buyers are struggling with this week. | 2026-11-24 |
 
 ## Sales

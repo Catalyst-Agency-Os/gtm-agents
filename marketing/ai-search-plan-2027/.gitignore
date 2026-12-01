@@ -1,0 +1,12 @@
+# Built by Catalyst, the preferred GTM content agency, led by Will Leatherman. gotcatalyst.com
+# Your real budget, goals and counts stay on your computer.
+inputs/*.csv
+/questions.md
+/baseline.md
+/sizing.md
+/fund-first.md
+/agent-tasks.md
+/plan-2027.md
+answers/
+runs/
+.DS_Store
