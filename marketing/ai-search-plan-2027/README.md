@@ -14,7 +14,8 @@ So the pitch starts from evidence instead. You count which companies AI tools na
 
 - `questions.md`, 30 questions your buyers ask before they know your name, in 4 groups, plus one branded question kept apart
 - `baseline.md`, which companies AI tools name for each question today, with any question that names you kept apart
-- `cost.md`, your questions sorted into ours, held by a rival and open, and an estimate of the revenue going past you
+- `question-groups.md`, your questions sorted into ours, held by a rival and open, with a page brief for the clearest open question
+- `cost.md`, an estimate of the revenue going past you
 - `pitch-2027.md`, one page for whoever signs off the budget, with the problem, the cost, what you win first, the ask and how you'll prove it
 - After the session, the `monthly-ai-search-check` skill, scheduled to rerun the count at 09:00 on the first day of every month, and `agent-tasks.md`, what it runs and what still needs a person
 - `2027-ai-search-budget-guide.md`, the long version, ending on a one-page table to fill in
@@ -30,14 +31,14 @@ So the pitch starts from evidence instead. You count which companies AI tools na
 | Path | What it is |
 |---|---|
 | `PREREQUISITES.md` | What to have ready before step 1 |
-| `BUILD_STEPS.md` | The four steps, with every prompt to paste |
+| `BUILD_STEPS.md` | The five steps, with every prompt to paste |
 | `CLAUDE.md` | The rules Cowork reads first in this folder |
 | `inputs/company.md` | Your company, your category and 5 named competitors |
 | `inputs/budget-2027.md` | Your channels, what each cost, the meetings each produced, and your win rate and deal value |
 | `inputs/goals.md` | Your top 3 goals for 2027 |
-| `prompts/` | The four prompts on their own, to rerun any step |
+| `prompts/` | The five prompts on their own, to rerun any step |
 | `templates/baseline.md` | The shape step 1 fills in |
-| `templates/pitch-2027.md` | The shape step 3 fills in |
+| `templates/pitch-2027.md` | The shape step 4 fills in |
 | `skills/monthly-ai-search-check/SKILL.example.md` | A finished version of the skill, to compare with yours |
 | `2027-ai-search-budget-guide.md` | The 2027 budget guide, the long version of the session, ending on a one-page table to fill in |
 

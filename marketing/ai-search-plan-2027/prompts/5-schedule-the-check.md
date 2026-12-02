@@ -1,4 +1,4 @@
-# Step 4, after the session, schedule the check
+# Step 5, after the session, schedule the check
 
 Run this once step 1 has produced a `baseline.md` you trust. It saves step 1 as a skill, schedules it for the first day of every month and writes `agent-tasks.md`.
 
@@ -11,8 +11,8 @@ on, plus the branded question. It counts any answers I pasted into
 answers/ that month, and uses a browser tool only the way step 1
 does. It writes the count to runs/<YYYY-MM>/baseline.md in the shape
 of templates/baseline.md, so no month overwrites another. It sorts
-every question into the three groups in cost.md and lists any
-question that changed group, or where we appeared or dropped out. It
+every question into the three groups in question-groups.md and lists
+any question that changed group, or where we appeared or dropped out. It
 labels every change as one to watch, never as proof, until it holds
 for three months in a row. It ends every run with three lines, which
 are the tools that ran, our share of answers this month and last

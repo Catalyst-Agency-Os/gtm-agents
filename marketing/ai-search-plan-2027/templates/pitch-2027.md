@@ -1,6 +1,6 @@
 # AI search, our 2027 pitch
 
-> Step 3 fills this in on one page. Every number names the file it came from in brackets, such as `[cost.md]`. A `[PLACEHOLDER]` stays until a person replaces it.
+> Step 4 fills this in on one page. Every number names the file it came from in brackets, such as `[cost.md]`. A `[PLACEHOLDER]` stays until a person replaces it.
 
 Prepared:
 For: whoever signs off the 2027 budget
@@ -26,17 +26,17 @@ The one assumption the estimate rests on.
 2.
 3.
 
-Then the questions a rival holds, and the sites their answers cite.
+Then the questions a rival holds, and the sites their answers cite. `[question-groups.md]`
 
 ## The ask
 
 | Line | What it covers | 2027 amount | Source |
 |---|---|---|---|
 | Measurement | The monthly count, plus the "how did you hear" field |  | `[budget-2027.md]` |
-| Our own pages | Answer pages for the open questions |  | `[cost.md]` |
-| Mentions on other sites | Comparison articles, reviews, newsletters and podcasts for the questions a rival holds |  | `[cost.md]` |
+| Our own pages | Answer pages for the open questions |  | `[question-groups.md]`, `[budget-2027.md]` |
+| Mentions on other sites | Comparison articles, reviews, newsletters and podcasts for the questions a rival holds |  | `[question-groups.md]`, `[budget-2027.md]` |
 | Time | A person's hours for the decisions the monthly check can't make |  | `[budget-2027.md]` |
-| Funded from | The channel with the fewest meetings for its spend |  | `[budget-2027.md]` |
+| Funded from | The channel with the highest cost per first meeting |  | `[budget-2027.md]` |
 
 ## How we'll prove it
 

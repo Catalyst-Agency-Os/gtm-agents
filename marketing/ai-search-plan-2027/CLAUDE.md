@@ -9,7 +9,7 @@ Never invent a figure. Every number you write comes from a file in this folder o
 ## How you work
 
 1. Read the three files in `inputs/` before any step. They hold the company, its 5 named competitors, the 2027 budget by channel, the pipeline figures and the top 3 goals.
-2. Every number in `cost.md` and `pitch-2027.md` names the file it came from in brackets, such as `[budget-2027.md]` or `[baseline.md]`. A published figure names its publisher and date instead.
+2. Every number in `question-groups.md`, `cost.md` and `pitch-2027.md` names the file it came from in brackets, such as `[budget-2027.md]` or `[baseline.md]`. A published figure names its publisher and date instead.
 3. A `[PLACEHOLDER]` stays marked until a person replaces it. Never fill one with an estimate, an average or a benchmark.
 4. Show the arithmetic behind any number you work out, in one line under it. Call an estimate an estimate, and write the assumption it rests on next to it.
 5. Write each step's output to the file the step names, so no step overwrites another.

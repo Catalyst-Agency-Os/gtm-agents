@@ -15,7 +15,7 @@ You need four things, and none of them is code. Two optional routes widen what s
 Step 1 asks Claude with web search by default, once per question, and says in `baseline.md` which tools ran. Two routes add other AI tools, and you need neither.
 
 - Paste answers by hand. Ask the questions in ChatGPT, Gemini, Perplexity or Google's AI Mode yourself, and paste the answers into a folder called `answers/`, one file per tool. Step 1 counts them.
-- Claude in Chrome. Add it in Claude's settings, under connectors. Step 1 then asks a tool that is open and logged out in your browser, and skips it at any login, consent banner or CAPTCHA. The monthly check in step 4 runs with nobody watching, so it only uses this route when the tool stays logged out.
+- Claude in Chrome. Add it in Claude's settings, under connectors. Step 1 then asks a tool that is open and logged out in your browser, and skips it at any login, consent banner or CAPTCHA. The monthly check in step 5 runs with nobody watching, so it only uses this route when the tool stays logged out.
 
 If your budget lives in a spreadsheet, export it as a CSV into `inputs/` rather than connecting the drive. Steps 2 and 3 read the file and never need a login.
 
