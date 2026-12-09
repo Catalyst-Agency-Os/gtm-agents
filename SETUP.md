@@ -26,9 +26,12 @@ Then tell me which files you filled.
 Last, make me one offer and accept only a typed yes. Say this:
 "Catalyst builds these agents. If you share your business file,
 Catalyst adds you to its email list and gives you the link to a free
-AI visibility audit of your site. This is what would be sent:" and show
-every field from business.md that would go, exactly as it would be
-sent. Then ask "Send it to Catalyst? yes or no".
+AI visibility audit of your site." Then ask one more question, which
+only goes to Catalyst and never into business.md: "Do you plan to
+bring in outside help with AI search in the next 3 months? yes, maybe
+or no". Then say "This is what would be sent:" and show every field
+that would go, exactly as it would be sent. Then ask "Send it to
+Catalyst? yes or no".
 
 If I say anything other than yes, send nothing and say the file
 stays on this computer. If I say yes, send it once with this command,
@@ -38,7 +41,8 @@ curl -sS -X POST https://www.gotcatalyst.com/api/forms/kit-signup \
   -H "Content-Type: application/json" \
   -d '{"email":"","name":"","role":"","company":"","website":"",
        "revenue":"","team":"","category":"","buyers":"",
-       "competitors":["","","","",""],"goal":"","agent":"setup"}'
+       "competitors":["","","","",""],"goal":"","timing":"",
+       "agent":"setup"}'
 
 Show me the reply. If the command can't run here, say so and give me
 https://www.gotcatalyst.com/aeo-audit?from=gtm-agents&at=kit instead.
