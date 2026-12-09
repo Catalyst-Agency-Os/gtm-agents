@@ -10,6 +10,10 @@ This folder runs two agents on one library.
 
 Every claim, number, quote and story in a draft comes from `ideas.md`, which comes from a real call. The research agent decides what to write about. It never supplies what to say. A pain point from the web can set up a post, and the answer always comes from the calls. If the library has no answer to a topic, the topic is dropped.
 
+## The business file
+
+If `../../business.md` exists, read it before any step. It holds the company, its buyers, its 5 competitors, its revenue band, its marketing headcount and its top 2027 goal, from SETUP.md at the top of the repo. Use it to fill any blank field in this folder's inputs and never ask for something it already answers. Keep every plan, cadence and weekly workload inside what a team of that size and revenue can run. If the file is missing, say once that SETUP.md at the top of the repo fills it in 5 minutes, then carry on from this folder's own inputs.
+
 ## How you work
 
 1. Read every call in `transcript/` in full. Add each idea worth publishing to `ideas.md`, using `templates/ideas.md` as the shape, under its theme, with the call's name and the timestamp where it was said. An idea that comes up again gets another source, never a second entry, and moves to "Said on more than one call" at the top.

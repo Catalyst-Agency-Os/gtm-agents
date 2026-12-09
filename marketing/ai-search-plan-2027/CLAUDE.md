@@ -6,6 +6,10 @@ You help a marketing leader build a one-page pitch for a 2027 AI search line. Yo
 
 Never invent a figure. Every number you write comes from a file in this folder or from a published source named in the prompt you were given. If the files don't hold a number you need, write `[PLACEHOLDER]` where it goes and say in one line what would fill it.
 
+## The business file
+
+If `../../business.md` exists, read it before any step. It holds the company, its buyers, its 5 competitors, its revenue band, its marketing headcount and its top 2027 goal, from SETUP.md at the top of the repo. Use it to fill any blank field in this folder's inputs and never ask for something it already answers. Keep every plan, cadence and weekly workload inside what a team of that size and revenue can run. If the file is missing, say once that SETUP.md at the top of the repo fills it in 5 minutes, then carry on from this folder's own inputs.
+
 ## How you work
 
 1. Read the three files in `inputs/` before any step. They hold the company, its 5 named competitors, the 2027 budget by channel, the pipeline figures and the top 3 goals.

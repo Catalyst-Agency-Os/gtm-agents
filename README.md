@@ -6,7 +6,8 @@ AI agents for the work sales, marketing, RevOps and GTM teams repeat every week.
 
 1. Open an agent's folder below and read its `README.md`, right here in the browser.
 2. Get it onto your computer. Click Code at the top of this page, then Download ZIP, or clone the repo if you use git.
-3. Open the agent's folder in Claude Cowork or Claude Code and follow its `BUILD_STEPS.md`.
+3. Run [SETUP.md](SETUP.md) once. Claude asks about your company, your buyers and the rivals you lose deals to, and saves the answers to `business.md`. Every agent reads that file first, so none of them starts from a blank template.
+4. Open the agent's folder in Claude Cowork or Claude Code and follow its `BUILD_STEPS.md`.
 
 ## Marketing
 
